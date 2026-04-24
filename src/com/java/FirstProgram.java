@@ -6,7 +6,7 @@ public class FirstProgram {
 		
 		void print()
 		{
-			System.out.println("welcome back to github session");		}
+			System.out.println("welcome back to GitHub session");		}
 
 
 	}
